@@ -1,0 +1,15 @@
+[project]
+name = "research-agent"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.0",
+    "openai>=1.0",
+    "httpx>=0.27",
+    "pdfplumber>=0.11",
+    "python-dotenv>=1.0",
+    "llama-index-core>=0.10",
+]
+
+[tool.setuptools.packages.find]
+include = ["agents*", "models*", "pipeline*", "orchestrator*"]

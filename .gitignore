@@ -1,0 +1,7 @@
+.env
+.venv/
+.idea/
+output/
+*.pyc
+__pycache__/
+research_agent.egg-info/
